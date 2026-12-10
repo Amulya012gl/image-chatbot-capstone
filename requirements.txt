@@ -1,4 +1,6 @@
 Streamlit
+tensorflow
+numpy
 Pillow
-requests
 python-dotenv
+google-genai
